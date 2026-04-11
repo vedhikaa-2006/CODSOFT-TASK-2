@@ -3,8 +3,8 @@
     --card-bg: #1e293b;
     --text-main: #f8fafc;
     --text-dim: #94a3b8;
-    --accent-x: #00b1fd; /* Sky Blue */
-    --accent-o: #2869f7; /* Amber Gold */
+    --accent-x: #00b1fd; 
+    --accent-o: #2869f7; 
     --border-color: #306ec5;
 }
 
@@ -28,7 +28,7 @@ body {
     width: 380px;
 }
 
-/* Score Board Styling */
+
 .score-board {
     display: flex;
     justify-content: space-between;
@@ -63,7 +63,7 @@ h1 { margin: 0; font-size: 1.8rem; }
 .ai-tag { color: var(--accent-o); font-size: 0.9rem; vertical-align: super; }
 #status { margin: 1rem 0; color: var(--text-dim); font-size: 0.9rem; height: 1.2rem; }
 
-/* Board */
+
 .board {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
